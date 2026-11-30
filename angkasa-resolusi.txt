@@ -1,0 +1,7 @@
+Hallo pak sandhika, salam kenal nama saya Angkasa dari Yogyakarta
+
+Resolusi Saya : 
+- Membuat website menggunakan framework javascript 
+- Membuat website menggunakan framework laravel beserta penetrasi testing website
+- Bisa mengetahui dan menguasai fundamental dan cara Maintenance website yang baik dan benar
+- Membuat aplikasi yang bermanfaat menggunakan chrome extension
