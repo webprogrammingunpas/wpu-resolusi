@@ -1,0 +1,10 @@
+Halo pak, selamat pagi/siang/sore/malam.
+nama Mulya, saya dari Subang dan saya seorang pelajar SMK dari Jurusan TKJ.
+saat ini saya sedang belajar dan fokus pada bidang web, khususnya pada sisi Frontend.
+
+resolusi saya:
+- membuat website dengan Javascript Framework
+- Membuat website dengan Vue/React Framework 
+- Fokus pada Frontend dulu
+- Ingin jadi Full-Stack 
+
